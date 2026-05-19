@@ -2,9 +2,6 @@
 
 ---
 
-## PÁGINA 1 → título: `Home`
-
----
 
 # RAG EduLLM
 
@@ -52,12 +49,6 @@ rag/
 ├── qdrant_storage/        # Datos persistentes de Qdrant (no editar)
 └── logs/                  # Logs con rotación automática
 ```
-
----
-
----
-
-## PÁGINA 2 → título: `Configuración`
 
 ---
 
@@ -196,11 +187,6 @@ Podés sobreescribir la configuración por defecto en `docker-compose.yml`:
 
 ---
 
----
-
-## PÁGINA 3 → título: `API-Reference`
-
----
 
 # API Reference
 
@@ -308,12 +294,6 @@ curl http://localhost:8002/health
 
 ---
 
----
-
-## PÁGINA 4 → título: `Arquitectura`
-
----
-
 # Arquitectura
 
 ## Diagrama del sistema
@@ -401,11 +381,6 @@ PointStruct
 
 ---
 
----
-
-## PÁGINA 5 → título: `Cómo-Extender`
-
----
 
 # Cómo Extender el Sistema
 
